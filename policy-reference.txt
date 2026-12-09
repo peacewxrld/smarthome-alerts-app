@@ -1,0 +1,1 @@
+The authoritative OPA policy is in the separate infra repository at policy/manifest.rego. The app repository's workflow checks it out before testing manifests. This marker file is informational only.

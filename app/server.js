@@ -147,6 +147,7 @@ function createRequestHandler(config, state, redisClient, logger = writeLog) {
         pod: os.hostname(),
         variant: Number(config.studentVariant),
         storage: 'redis',
+        release: 'r20261209-064256',
       });
     }
 
